@@ -5,27 +5,27 @@ Galerie Planung:	2
 Wireframe	2
 
 
-Planung
+#Planung
 03.08.2024 – Start der Planung für die Website und Festlegung des Zeitrahmens:
 In diesem Schritt wird der grundsätzliche Aufbau der Seite festgelegt. Es wird entschieden, welche Inhalte auf der Seite erscheinen und wie diese organisiert werden. Zusätzlich wird der Zeitplan für die Erstellung der Seite festgelegt, um sicherzustellen, dass alle Aufgaben rechtzeitig abgeschlossen werden.
 
-10.09.2024 – Bereitstellung auf GitHub:
+##10.09.2024 – Bereitstellung auf GitHub:
 Die grundlegenden Dateien und das Projekt werden auf GitHub hochgeladen, damit eine Versionskontrolle gewährleistet ist und das Projekt öffentlich oder mit einem Team geteilt werden kann. Dies ist der offizielle Beginn der Entwicklungsphase.
 
-17.09.2024 – Start der Entwicklung:
+##17.09.2024 – Start der Entwicklung:
 Der eigentliche Entwicklungsprozess beginnt, bei dem das Layout der Seite erstellt, erste Funktionen implementiert und Inhalte eingebunden werden. Hier beginnt auch die Arbeit an den multimedialen Inhalten wie Video und Bildergalerie.
 
-24.09.2024 – Fertigstellung der Bildergalerie und Beschriftungen:
+##24.09.2024 – Fertigstellung der Bildergalerie und Beschriftungen:
 Die Bildergalerie wird fertiggestellt, alle Bilder werden korrekt eingebunden und es werden Beschriftungen für jedes Bild hinzugefügt. Ziel ist es, eine interaktive und informative Galerie zu schaffen, die es den Nutzern ermöglicht, mehr über die einzelnen PC-Komponenten zu erfahren.
 
-Website-Planung
+#Website-Planung
 Videoplanung:
 Ich plane ein kurzes Video zu erstellen, das den Aufbau eines PCs zeigt. Der Fokus liegt dabei darauf, die wichtigen Schritte bei der Installation der Hauptkomponenten zu demonstrieren. Zum Beispiel werde ich zeigen, wie das Motherboard in das Gehäuse eingebaut wird und wie die Komponenten miteinander verbunden werden. Das Video soll eine klare und leicht verständliche Anleitung bieten, die für Anfänger hilfreich ist. Es wird in einem Tutorial-Stil aufgenommen und soll visuell ansprechend gestaltet werden, um das Interesse der Zuschauer zu wecken.
 
-Galerie Planung:
+##Galerie Planung:
 Für die Galerie plane ich, die verschiedenen PC-Komponenten visuell darzustellen. Jedes Bild in der Galerie wird interaktiv sein – wenn man auf ein Bild klickt, wird es vergrössert und darunter erscheint eine detaillierte Beschreibung der jeweiligen Komponente. Diese Beschreibungen werden Informationen wie die Funktion und Bedeutung der Komponente enthalten. Die Galerie soll es Nutzern ermöglichen, sich ein besseres Bild von den einzelnen Bauteilen eines PCs zu machen und mehr über ihre Bedeutung beim PC-Aufbau zu erfahren.
 
-Wireframe
+##Wireframe
 Der Wireframe für die Website wird die grundlegende Struktur und das Layout der Seite festlegen. Die Hauptseite wird in mehrere Abschnitte unterteilt:
 
 Header – enthält den Titel der Website und die Navigation.
