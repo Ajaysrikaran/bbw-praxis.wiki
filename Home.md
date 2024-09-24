@@ -1,10 +1,3 @@
-Inhalt
-Planung	1
-Videoplanung:	2
-Galerie Planung:	2
-Wireframe	2
-
-
 # Planung
 03.08.2024 – Start der Planung für die Website und Festlegung des Zeitrahmens:
 In diesem Schritt wird der grundsätzliche Aufbau der Seite festgelegt. Es wird entschieden, welche Inhalte auf der Seite erscheinen und wie diese organisiert werden. Zusätzlich wird der Zeitplan für die Erstellung der Seite festgelegt, um sicherzustellen, dass alle Aufgaben rechtzeitig abgeschlossen werden.
