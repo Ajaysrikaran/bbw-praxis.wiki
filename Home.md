@@ -26,4 +26,7 @@ Video-Bereich – Hier wird das Tutorial-Video eingebettet, das den Aufbau eines
 Bildergalerie – Der Bereich, in dem die PC-Komponenten aufgelistet und dargestellt werden. Wenn der Nutzer auf ein Bild klickt, wird es vergrössert und eine detaillierte Beschreibung erscheint.
 Footer – enthält Kontaktinformationen, Links zu sozialen Medien und weitere nützliche Informationen.
 Der Wireframe soll sicherstellen, dass die Website einfach zu navigieren ist und die Inhalte klar und übersichtlich dargestellt werden.
+![Wireframe](https://github.com/Ajaysrikaran/bbw-praxis/blob/main/wiki_Bilder/WhatsApp%20Bild%202024-10-08%20um%2021.41.58_19377367.jpg)
+![Wireframe](https://github.com/Ajaysrikaran/bbw-praxis/blob/main/wiki_Bilder/WhatsApp%20Bild%202024-10-08%20um%2021.41.51_d18ba4e3.jpg)
+
 
