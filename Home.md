@@ -11,6 +11,9 @@ Der eigentliche Entwicklungsprozess beginnt, bei dem das Layout der Seite erstel
 ## 24.09.2024 – Fertigstellung der Bildergalerie und Beschriftungen:
 Die Bildergalerie wird fertiggestellt, alle Bilder werden korrekt eingebunden und es werden Beschriftungen für jedes Bild hinzugefügt. Ziel ist es, eine interaktive und informative Galerie zu schaffen, die es den Nutzern ermöglicht, mehr über die einzelnen PC-Komponenten zu erfahren.
 
+#Journal
+
+
 # Website-Planung
 Videoplanung:
 Ich plane ein kurzes Video zu erstellen, das den Aufbau eines PCs zeigt. Der Fokus liegt dabei darauf, die wichtigen Schritte bei der Installation der Hauptkomponenten zu demonstrieren. Zum Beispiel werde ich zeigen, wie das Motherboard in das Gehäuse eingebaut wird und wie die Komponenten miteinander verbunden werden. Das Video soll eine klare und leicht verständliche Anleitung bieten, die für Anfänger hilfreich ist. Es wird in einem Tutorial-Stil aufgenommen und soll visuell ansprechend gestaltet werden, um das Interesse der Zuschauer zu wecken.
