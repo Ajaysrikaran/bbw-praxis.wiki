@@ -12,6 +12,21 @@ Der eigentliche Entwicklungsprozess beginnt, bei dem das Layout der Seite erstel
 Die Bildergalerie wird fertiggestellt, alle Bilder werden korrekt eingebunden und es werden Beschriftungen für jedes Bild hinzugefügt. Ziel ist es, eine interaktive und informative Galerie zu schaffen, die es den Nutzern ermöglicht, mehr über die einzelnen PC-Komponenten zu erfahren.
 
 # Journal
+### 3. September 2024
+Der erste Schritt meines Projekts bestand darin, alles rund um das Thema PC zusammenzutragen. Ich habe damit begonnen, Informationen zu sammeln und die Struktur meiner Website zu planen. Ich erstelle ein GitHub-Repository, um alles zu organisieren, und richte dort auch ein Wiki ein, um die Fortschritte zu dokumentieren.
+
+### 10. September 2024
+Diese Woche stand die technische Planung im Vordergrund. Ich habe festgelegt, welche Technologien und Tools ich für das Projekt nutzen werde. GitHub ist weiterhin mein zentrales Planungstool, und ich habe die ersten Details zum Layout und der Benutzeroberfläche im Wiki festgehalten.
+
+### 17. September 2024
+Ich habe mich darauf konzentriert, die Inhalte meiner Website zu strukturieren. Es ist wichtig, die Informationen klar und logisch darzustellen. Das Wiki habe ich weiter gefüllt, um die gesamte Planung transparent zu halten und später die Implementierung zu erleichtern.
+
+### 24. September 2024
+Die Planungsphase ist nun weitestgehend abgeschlossen. Alle wichtigen Informationen und das Grundgerüst der Website stehen. Jetzt bin ich bereit, mit der eigentlichen Programmierung zu beginnen. Ich habe meine Ziele und Anforderungen klar definiert und fühle mich bereit für den nächsten Schritt.
+
+### 22. Oktober 2024
+Heute ist der grosse Tag: Ich habe mit der Programmierung der Website begonnen. Der Plan und das Wiki auf GitHub geben mir klare Vorgaben, sodass ich jetzt mit der Umsetzung der ersten Funktionen starte. Ich freue mich, dieses Projekt endlich in die Tat umzusetzen.
+
 
 
 # Website-Planung
