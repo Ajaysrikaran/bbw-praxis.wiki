@@ -11,7 +11,7 @@ Der eigentliche Entwicklungsprozess beginnt, bei dem das Layout der Seite erstel
 ## 24.09.2024 – Fertigstellung der Bildergalerie und Beschriftungen:
 Die Bildergalerie wird fertiggestellt, alle Bilder werden korrekt eingebunden und es werden Beschriftungen für jedes Bild hinzugefügt. Ziel ist es, eine interaktive und informative Galerie zu schaffen, die es den Nutzern ermöglicht, mehr über die einzelnen PC-Komponenten zu erfahren.
 
-#Journal
+# Journal
 
 
 # Website-Planung
