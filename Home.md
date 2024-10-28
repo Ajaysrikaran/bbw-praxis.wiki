@@ -30,7 +30,6 @@ Heute ist der grosse Tag: Ich habe mit der Programmierung der Website begonnen. 
 
 
 # Website-Planung
-
 ## Videoplanung:
 Ich plane ein kurzes Video zu erstellen, das den Aufbau eines PCs zeigt. Der Fokus liegt dabei darauf, die wichtigen Schritte bei der Installation der Hauptkomponenten zu demonstrieren. Zum Beispiel werde ich zeigen, wie das Motherboard in das Gehäuse eingebaut wird und wie die Komponenten miteinander verbunden werden. Das Video soll eine klare und leicht verständliche Anleitung bieten, die für Anfänger hilfreich ist. Es wird in einem Tutorial-Stil aufgenommen und soll visuell ansprechend gestaltet werden, um das Interesse der Zuschauer zu wecken.
 
