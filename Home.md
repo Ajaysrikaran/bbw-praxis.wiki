@@ -27,6 +27,23 @@ Die Planungsphase ist nun weitestgehend abgeschlossen. Alle wichtigen Informatio
 ### 22. Oktober 2024
 Heute habe ich mit der Programmierung der Website begonnen. Der Plan und das Wiki auf GitHub geben mir klare Vorgaben, sodass ich nun die ersten Funktionen umsetze. Ich freue mich, dass das Projekt endlich startet.
 
+### 29. Oktober 2024
+Die Homepage ist jetzt funktional und sieht gut aus. Die Navigationsleiste und der Footer sind abgeschlossen, und die ersten Inhalte wurden hinzugefügt. Der Fokus liegt jetzt darauf, die Benutzeroberfläche noch flüssiger zu gestalten und zusätzliche interaktive Elemente zu integrieren. Ich möchte sicherstellen, dass alles gut funktioniert und schnell geladen wird.
+
+### 5. November 2024
+Ich habe die ersten großen Abschnitte der Website fertiggestellt, darunter das "Über uns"-Kapitel und die "Home"-Seite. Die Webseite ist nun deutlich informativer und übersichtlicher. Ich konzentriere mich weiter darauf, den Desktop-Bereich der Website zu optimieren, sodass alles klar und ansprechend angezeigt wird.
+
+### 12. November 2024
+Die Navigation und alle Hauptbereiche der Seite sind jetzt benutzerfreundlich. Ich arbeite an einer besseren Integration von interaktiven Animationen, die den Nutzer auf Desktop-Geräten ansprechen und die Seite dynamischer machen sollen.
+
+### 19. November 2024
+Ich habe beschlossen, die Funktionalität der Website weiter zu erweitern und noch mehr Inhalte hinzuzufügen. Der Fokus liegt weiterhin auf einer klar strukturierten Desktop-Version, die eine benutzerfreundliche Navigation bietet. Ich teste die Seite regelmäßig auf verschiedenen Desktop-Bildschirmen, um sicherzustellen, dass sie auf allen Geräten gut aussieht.
+
+### 26. November 2024
+Ich habe fast alle wichtigen Funktionen fertiggestellt und konzentriere mich jetzt auf die Verfeinerung des Designs. In den nächsten Tagen möchte ich die letzten Fehler beheben und die Website weiter verbessern.
+
+### 3. Dezember 2024
+In den letzten Tagen habe ich mich intensiv mit der Optimierung der Benutzeroberfläche und der Funktionsweise auf Desktop-Computern beschäftigt. Die wichtigsten Seiten sind jetzt funktionsfähig, und es bleibt nur noch, einige zusätzliche Features zu implementieren. Momentan fehlen noch die Bilder, die ich bald hinzufügen werde. Ich plane, die Seite gründlich zu testen und mögliche Fehler zu korrigieren, bevor ich sie endgültig präsentiere.
 
 
 # Website-Planung
