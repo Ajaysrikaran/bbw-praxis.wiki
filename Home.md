@@ -25,7 +25,7 @@ Ich habe mich darauf konzentriert, die Inhalte meiner Website zu strukturieren. 
 Die Planungsphase ist nun weitestgehend abgeschlossen. Alle wichtigen Informationen und das Grundgerüst der Website stehen. Jetzt bin ich bereit, mit der eigentlichen Programmierung zu beginnen. Ich habe meine Ziele und Anforderungen klar definiert und fühle mich bereit für den nächsten Schritt.
 
 ### 22. Oktober 2024
-Heute ist der grosse Tag: Ich habe mit der Programmierung der Website begonnen. Der Plan und das Wiki auf GitHub geben mir klare Vorgaben, sodass ich jetzt mit der Umsetzung der ersten Funktionen starte. Ich freue mich, dieses Projekt endlich in die Tat umzusetzen.
+Heute habe ich mit der Programmierung der Website begonnen. Der Plan und das Wiki auf GitHub geben mir klare Vorgaben, sodass ich nun die ersten Funktionen umsetze. Ich freue mich, dass das Projekt endlich startet.
 
 
 
